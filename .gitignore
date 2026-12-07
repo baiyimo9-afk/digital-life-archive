@@ -1,0 +1,62 @@
+# --- Secrets and credentials ---
+config.yaml
+.env
+.env.*
+*.cookie
+*.cookies
+cookies.txt
+credentials.yaml
+credentials.yml
+*.secret
+*.key
+!*.key.pub
+
+# --- Runtime state and ledgers ---
+state.json
+*.jsonl
+*.csv
+*.sqlite
+*.sqlite3
+last_run_summary.json
+remote_inventory_*.json
+
+# --- Generated media and exports ---
+output/
+temp/
+tmp/
+evidence/
+media/
+exports/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# --- Generated diary media (keep source Markdown templates only) ---
+digital-life-archive/
+My_Life_Archive/
+01_时间线/
+03_媒体素材/
+03_media/
+04_汇总报告/
+导出/
+hls_segments/
+frames/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# --- IDE and OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

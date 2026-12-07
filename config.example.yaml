@@ -1,0 +1,49 @@
+# Copy to config.yaml and fill in local paths and credentials.
+# Never commit config.yaml, cookie jars, exported media, or generated ZIP files.
+
+quark:
+  # MozillaCookieJar exported from the logged-in web session.
+  cookie_jar: /path/to/quark/cookies.txt
+  page_size: 100
+  # Local on-disk budget for one review batch, in GB.
+  batch_budget_gb: 10
+  large_file_limit_mib: 50
+  large_stream_fallback_bytes: 524288000
+  temp_dir: /path/to/temp/review
+
+archive:
+  # All diary Markdown, evidence media and generated exports live under this root.
+  root: /path/to/project/digital-life-archive
+  timeline_dir: 01_时间线
+  media_dir: 03_媒体素材
+  reports_dir: 04_汇总报告
+  export_dir: 导出
+
+review:
+  small_video_frame_interval_sec: 5
+  large_video_frame_interval_sec: 10
+  one_hour_video_frame_interval_sec: 30
+  two_hour_video_frame_interval_sec: 60
+
+exporters:
+  embedded_html: true
+  external_html: true
+  diary_zip: true
+  obsidian_vault_zip: true
+  ima_markdown_zip: true
+  # Long-period reports must never embed Base64 images.
+  report_embedded_images: false
+
+ima:
+  # Leave credentials in environment variables or a restricted local file.
+  # client_id / api_key below are optional examples; do not paste secrets in Git.
+  client_id_env: IMA_CLIENT_ID
+  api_key_env: IMA_API_KEY
+  credentials_file: /path/to/ima/credentials.yaml
+  knowledge_base_id: ""
+  api_base_url: https://ima.qq.com
+
+security:
+  omit_cookie_values_from_logs: true
+  omit_tokens_from_manifests: true
+  exclude_private_transcript_text: true
