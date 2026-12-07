@@ -12,6 +12,34 @@
   - 知识库共享：纯 Markdown + 相对路径图片 ZIP，可导入 ima 知识库。
 - **隐私优先**：Cookie、API Key、临时 COS 凭证不进入日志、日记、Markdown、HTML、ZIP 或定时任务规则；汇总报告禁止 Base64 内嵌图片。
 
+## 产品示意图
+
+这些说明图由 AI 生成，画面中的日记文字与场景均为虚构示例，不包含任何真实个人信息或凭证。
+
+![网盘相册中的照片和视频，会经过下载与抽帧，生成日记，再分别送到手机、电脑和知识库。](docs/images/architecture-pipeline.jpg)
+
+*网盘相册中的照片和视频，会经过下载与抽帧，生成日记，再分别送到手机、电脑和知识库。*
+
+![同一天的生活记录，可以在手机 HTML、电脑 Obsidian 仓库和知识库 Markdown 之间流转。](docs/images/multi-end-exports.jpg)
+
+*同一天的生活记录，可以在手机 HTML、电脑 Obsidian 仓库和知识库 Markdown 之间流转。*
+
+![Cookie 和 API Key 只留在本机，不进入 Git、日记、日志或导出包。](docs/images/privacy-first.jpg)
+
+*Cookie 和 API Key 只留在本机，不进入 Git、日记、日志或导出包。*
+
+![单日日记可以内嵌图片供手机阅读；周报、月报、年报使用外链图片，避免文件过大导致手机卡顿。](docs/images/daily-vs-long-reports.jpg)
+
+*单日日记可以内嵌图片供手机阅读；周报、月报、年报使用外链图片，避免文件过大导致手机卡顿。*
+
+![夜间自动把当日影像整理成 Markdown、HTML 和 Vault ZIP。](docs/images/nightly-archive.jpg)
+
+*夜间自动把当日影像整理成 Markdown、HTML 和 Vault ZIP。*
+
+![长视频完整解码后按间隔抽帧，把代表帧作为日记证据。](docs/images/video-to-diary-frames.jpg)
+
+*长视频完整解码后按间隔抽帧，把代表帧作为日记证据。*
+
 ## 架构流程
 
 ```mermaid
