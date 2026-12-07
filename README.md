@@ -40,6 +40,32 @@
 
 *长视频完整解码后按间隔抽帧，把代表帧作为日记证据。*
 
+## 真实界面示意（已脱敏）
+
+除上方 AI 生成的产品示意图外，下面几张是真实交互界面的局部裁切，只保留导出与归档相关区域，并已用实心色块遮盖状态栏、头像、输入栏等无关信息。它们用于说明多端导出长什么样，不是原始聊天，也不是私人日记正文。
+
+![Obsidian 仓库打包选项](docs/images/ui-redacted/ui-obsidian-export-options.jpg)
+
+*Obsidian 仓库 ZIP / 安装包存档等导出选项。*
+
+![Obsidian Vault 包交付](docs/images/ui-redacted/ui-obsidian-vault-ready.jpg)
+
+*Vault ZIP 交付示意。*
+
+![多格式导出：Markdown、HTML、日记 ZIP、Obsidian Vault ZIP](docs/images/ui-redacted/ui-multi-format-exports.jpg)
+
+*Markdown / HTML / 日记 ZIP / Obsidian Vault ZIP 四类导出。*
+
+![知识库专用 Markdown 导入包](docs/images/ui-redacted/ui-ima-markdown-package.jpg)
+
+*面向知识库的纯 Markdown + 相对路径图片导入包。*
+
+![导出规则与多端打包进展](docs/images/ui-redacted/ui-pipeline-export-milestones.jpg)
+
+*导出规则与多端打包相关的进展记录。*
+
+更多说明见 [`docs/images/ui-redacted/`](docs/images/ui-redacted/)。
+
 ## 效果演示：一张图 + 时间 + 发生了什么
 
 项目的核心产出不是「再生成一张说明图」，而是把每天的照片 / 视频整理成可阅读的生活记录：**每一条证据 = 一张图 + 时间 + 发生了什么**。
@@ -68,6 +94,16 @@
 *2026-03-15 21:05 · 书桌夜读：台灯、笔记本与电脑（演示画面，无账号或密钥）。*
 
 更多条目（含视频代表帧字段：时长、类型、可见事实）见 [`examples/demo-day/2026-03-15.md`](examples/demo-day/2026-03-15.md)。
+
+### 功能演示视频
+
+另有一支约 55 秒的功能演示短片（虚构叙事，非真实照片 / 真实聊天）：
+
+- 视频：[`docs/demo/diary-story.mp4`](docs/demo/diary-story.mp4)（约 12 MB，1920×1080；为方便克隆已再压缩）
+- 目录说明：[`docs/demo/`](docs/demo/)
+- 配乐：Kevin MacLeod《Gymnopédie No.1》（CC BY），许可见 [`docs/demo/MUSIC-LICENSE.txt`](docs/demo/MUSIC-LICENSE.txt) 与 [`docs/demo/配乐许可.txt`](docs/demo/配乐许可.txt)
+
+片中人物与事件均为虚构，仅用于说明「影像 → 归档 → 日记」的流程观感。视频源工程不在本仓库。
 
 ## 架构流程
 
@@ -109,7 +145,9 @@ OpenSource_Digital_Life_Archive/
 │   ├── run_build_archive.py       # 日记与导出包构建入口
 │   └── run_ima_import.py           # 单日日记和证据图知识库上传入口
 ├── docs/
-│   └── images/                   # 产品说明示意图（AI 生成，虚构场景）
+│   ├── images/                   # 产品说明示意图（AI 生成，虚构场景）
+│   ├── images/ui-redacted/       # 真实界面局部示意（已脱敏）
+│   └── demo/                     # 功能演示视频与配乐许可（体积较大）
 ├── examples/
 │   └── demo-day/                 # 效果演示：一张图 + 时间 + 发生了什么
 └── src/
